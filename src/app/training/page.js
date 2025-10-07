@@ -118,7 +118,7 @@ export default function TrainingPage() {
     // Legs
     3: {
       title: "Squats",
-      target: 15,
+      target: 6,
       duration: 300,
       description: "Keep your back straight and lower down slowly",
     },

@@ -120,10 +120,10 @@ export default function SummaryPage() {
     `;
     if (session.collectedLandmarks && session.collectedLandmarks.length > 0) {
       prompt += `
-        Also, analyze the user's movement using these pose landmarks (first 10 seconds): ${JSON.stringify(
+        Also, analyze the user's movement using these pose landmarks from google mediapipe and closely analyze the movements for posture in the given workout (first 10 seconds): ${JSON.stringify(
           session.collectedLandmarks
         )}.
-        Comment on posture, range of motion, and any common mistakes you see in the landmark data.
+        Comment on posture, range of motion, and any common mistakes you see in the landmark data from google mediapipe.
       `;
     }
 
